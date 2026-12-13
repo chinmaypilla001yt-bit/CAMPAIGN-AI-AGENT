@@ -4,6 +4,7 @@ Retrieves delivery/outcome/secondary/ad-limit data and computes candidate metric
 All arithmetic in Python/SQL.
 """
 
+import re
 from core import database as db
 from core.metrics import (
     scope_max_spend, check_secondary, aggregate_secondary, status_for_outcome,
@@ -24,6 +25,31 @@ def gather(row, as_of):
     return eligible_scopes, scope_deliveries, all_deliveries
 
 
+def _signed_contribution(ad_id, row, scope_id, as_of):
+    """Determine signed contribution per qualifying unit for an ad."""
+    # 1. ad_limits reason
+    al = db.latest_ad_limit(scope_id, ad_id, as_of)
+    if al and al.get("reason"):
+        m = re.search(r"[Cc]ontribution is \$([0-9]+(?:\.[0-9]+)?)", al["reason"])
+        if m:
+            return float(m.group(1))
+        m = re.search(r"contribution (?:of )?\$([0-9]+(?:\.[0-9]+)?)", al["reason"], re.I)
+        if m:
+            return float(m.group(1))
+    # 2. question: "$22 per ... for ad_09"
+    q = row.get("question") or ""
+    for m in re.finditer(r"\$([0-9]+(?:\.[0-9]+)?)\s*(?:per [a-z ]+?)?\s*for\s+(ad_\d+)", q, re.I):
+        if m.group(2) == ad_id:
+            return float(m.group(1))
+    # 4. row-level outcome value
+    if row.get("outcome_value_usd"):
+        try:
+            return float(row["outcome_value_usd"])
+        except Exception:
+            pass
+    return 1.0
+
+
 def build_candidates(row, ci, as_of):
     case_id = row["case_id"]
     campaign_id = row["campaign_id"]
@@ -37,6 +63,9 @@ def build_candidates(row, ci, as_of):
     sec_limit = float(row["secondary_limit_pct"])
     min_confirmed = ci.get("min_confirmed_outcomes")
     booking = ci.get("booking_constraints", {})
+    full_budget_alt = ("full-budget alternative" in (row.get("question") or "").lower()
+                       or "full budget alternative" in (row.get("question") or "").lower()
+                       or "reservation" in (row.get("question") or "").lower())
 
     eligible_scopes, scope_deliveries, all_deliveries = gather(row, as_of)
 
@@ -66,6 +95,12 @@ def build_candidates(row, ci, as_of):
                 # unavailable contributes nothing
             sec_reports = [db.latest_secondary(d["delivery_id"], sec_metric, as_of) for d in ads_delivs]
             sec_status, sec_value, sec_pending = aggregate_secondary(sec_reports)
+            if confirmed_outcomes > 0:
+                primary_status = "confirmed"
+            elif pending_outcome:
+                primary_status = "pending"
+            else:
+                primary_status = "unavailable"
             al = db.latest_ad_limit(sid, ad_id, as_of)
             if al is not None and al.get("max_spend_usd") is not None:
                 cap = float(al["max_spend_usd"])
@@ -87,6 +122,21 @@ def build_candidates(row, ci, as_of):
                 eligible = False
             if confirmed_outcomes == 0 and not pending_outcome:
                 eligible = False
+            # pending primary outcomes are not confirmed evidence -> do not fund
+            if primary_status != "confirmed":
+                eligible = False
+            # projected net for full-budget alternatives
+            projected = None
+            projected_net = None
+            if full_budget_alt and confirmed_outcomes > 0 and total_spend > 0:
+                projected = int(cap * confirmed_outcomes / total_spend)
+                if objective == "net_value":
+                    vp = _signed_contribution(ad_id, row, sid, as_of)
+                    projected_net = contribution_value(projected, vp, incentive, cap)
+                else:
+                    projected_net = projected
+            if full_budget_alt and projected_net is not None and projected_net <= 0:
+                eligible = False
 
             # primary value
             if objective == "cost_per_outcome":
@@ -100,18 +150,11 @@ def build_candidates(row, ci, as_of):
                 efficiency = (confirmed_outcomes / total_spend) if total_spend > 0 else 0.0
             else:  # net_value
                 # signed contribution per qualifying unit may be in question; use outcome_value if provided else 1
-                val_per = outcome_value if outcome_value is not None else 1.0
+                val_per = _signed_contribution(ad_id, row, sid, as_of)
                 # net contribution: outcomes * val_per - incentives - media cost
                 net = contribution_value(confirmed_outcomes, val_per, incentive, total_spend)
                 primary_value = net
                 efficiency = (net / total_spend) if total_spend > 0 else 0.0
-
-            if confirmed_outcomes > 0:
-                primary_status = "confirmed"
-            elif pending_outcome:
-                primary_status = "pending"
-            else:
-                primary_status = "unavailable"
 
             # evidence state for primary
             primary_evidence_state = "confirmed_positive" if confirmed_outcomes > 0 else ("pending" if pending_outcome else "unavailable")
@@ -134,6 +177,8 @@ def build_candidates(row, ci, as_of):
                 "meets": meets,
                 "eligible": eligible,
                 "efficiency": efficiency,
+                "projected_net": projected_net,
+                "full_budget_alt": full_budget_alt,
                 "deliveries": ads_delivs,
                 "out_reports": out_reports,
                 "sec_reports": sec_reports,
@@ -146,6 +191,12 @@ def build_candidates(row, ci, as_of):
         def rk(c):
             pv = c["primary_value"] if c["primary_value"] is not None else float("inf")
             return (0 if c["eligible"] else 1, pv, -c["confirmed_outcomes"])
+    elif full_budget_alt:
+        def rk(c):
+            pn = c.get("projected_net")
+            # higher projected net first
+            key = -(pn if pn is not None else 0)
+            return (0 if c["eligible"] else 1, key)
     else:
         def rk(c):
             return (0 if c["eligible"] else 1, -c["efficiency"])

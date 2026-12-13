@@ -30,6 +30,12 @@ def get_ad(ad_id):
     r = q("ads.sqlite", "SELECT * FROM ads WHERE ad_id=?", (ad_id,))
     return r[0] if r else None
 
+def get_peer_ads(campaign_id):
+    return q("ads.sqlite", "SELECT * FROM ads WHERE campaign_id=? AND ad_source='peer'", (campaign_id,))
+
+def get_deliveries_for_ad(ad_id):
+    return q("delivery_report.sqlite", "SELECT * FROM delivery_report WHERE ad_id=?", (ad_id,))
+
 
 def latest_outcome(delivery_id, event, as_of):
     rows = q("outcome_reports.sqlite",

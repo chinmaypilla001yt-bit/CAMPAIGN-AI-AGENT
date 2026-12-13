@@ -84,6 +84,8 @@ Return JSON with keys: element (string), proposed_change (string), reference (st
                         "element": obj.get("element", "creative"),
                         "proposed_change": obj.get("proposed_change", "Retain and test."),
                         "reference": obj.get("reference", None),
+                        "reason": obj.get("reason"),
+                        "source_id": obj.get("source_id"),
                         "confidence": obj.get("confidence"),
                         "kind": obj.get("kind"),
                         "gemini_used": True,
@@ -112,6 +114,8 @@ Return JSON with keys: element (string), proposed_change (string), reference (st
                 "element": element,
                 "proposed_change": proposed,
                 "reference": reference,
+                "reason": proposed,
+                "source_id": (segs[0]["segment_report_id"] if segs else None),
                 "confidence": "medium",
                 "kind": "hypothesis",
                 "gemini_used": False,
@@ -127,6 +131,8 @@ Return JSON with keys: element (string), proposed_change (string), reference (st
             "element": "creative",
             "proposed_change": "No eligible funded variant; recommend new creative test.",
             "reference": None,
+            "reason": "No eligible funded variant.",
+            "source_id": None,
             "gemini_used": False,
         })
     return recs, gemini_used_any

@@ -14,15 +14,23 @@ notepad .env
 Set `GEMINI_API_KEY` in `.env` to enable AI mode. Leave empty for deterministic fallback.
 
 ## Run
-From repo root:
+From the repository root (with `dataset/` beside `code/`):
 ```
 py -3 code/main.py
 ```
-Generates `output.csv` at repo root.
+Or from an extracted archive directory with `dataset/` in its parent:
+```
+py main.py
+```
+Generates `output.csv` at the repository root.
 
 ## Evaluation
 ```
 py -3 code/evaluation/run_evaluation.py
+```
+or, from an extracted archive directory:
+```
+py evaluation/run_evaluation.py
 ```
 
 ## Notes

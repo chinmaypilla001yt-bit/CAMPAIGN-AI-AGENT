@@ -87,12 +87,12 @@ def parse_booking_constraint(question):
         "fund_only_one_market": False,
         "complete_block_only": False,
     }
-    if "at most one" in q and "block" in q:
+    if "at most one" in q:
         c["at_most_one_complete_block"] = True
-    if "do not partially" in q or "no partial" in q or "complete block" in q:
+    if "do not partially" in q or "no partial" in q or "complete block" in q or "full-budget" in q or "full block" in q or "indivisible" in q:
         c["no_partial_booking"] = True
     if "fund only one market" in q or "one market" in q:
         c["fund_only_one_market"] = True
-    if "complete booking" in q:
+    if "complete booking" in q or "complete block" in q:
         c["complete_block_only"] = True
     return c

@@ -76,15 +76,23 @@ def build_comparisons(row, all_deliveries, as_of, budget_left):
 
     # proposed test
     qlow = (question or "").lower()
-    if any(k in qlow for k in ["test", "experiment", "comparison", "a/b", "ab test"]):
-        prices = re.findall(r"\$(\d+(?:\.\d+)?)", question or "")
+    test_intent = any(k in qlow for k in [
+        "test next", "test a ", "test an ", "test the ", "propose", "compare",
+        "comparison", "experiment", "a/b", "ab test", "what to test", "next edit",
+    ])
+    if test_intent:
         est = None
-        if len(prices) >= 2:
+        arm_m = re.search(r"\$(\d+(?:\.\d+)?)\s*(?:of media)?\s*per arm", question or "", re.I)
+        fee_m = re.search(r"\$(\d+(?:\.\d+)?)\s*(?:one-time|setup)\s*\$?\s*(?:fee)?", question or "", re.I)
+        # fallback fee pattern
+        if not fee_m:
+            fee_m = re.search(r"one-time \$(\d+(?:\.\d+)?)", question or "", re.I)
+        if arm_m:
             try:
-                est = float(prices[0]) + float(prices[1])
-                fee_m = re.search(r"\$(\d+(?:\.\d+)?)\s*(?:setup|fee)", question or "")
-                if fee_m:
-                    est += float(fee_m.group(1))
+                est = 2 * float(arm_m.group(1))
+                fm = re.search(r"\$(\d+(?:\.\d+)?)\s*(?:setup|fee)", question or "", re.I)
+                if fm:
+                    est += float(fm.group(1))
             except Exception:
                 est = None
         avail = budget_left
@@ -92,14 +100,15 @@ def build_comparisons(row, all_deliveries, as_of, budget_left):
 
         # deadline feasibility
         days = re.findall(r"(\d+)\s*days?", question or "")
-        delivery_days = int(days[0]) if len(days) >= 1 else 7
-        reporting_days = int(days[1]) if len(days) >= 2 else 7
+        delivery_days = int(days[0]) if len(days) >= 1 else None
+        reporting_days = int(days[1]) if len(days) >= 2 else None
         as_of_date = _parse_date(as_of)
         dl_date = _parse_date(deadline)
         expected_completion = None
         fits_deadline = None
-        if as_of_date:
-            expected_completion = (as_of_date + timedelta(days=delivery_days + reporting_days)).isoformat()
+        if as_of_date and delivery_days is not None:
+            rd = reporting_days if reporting_days is not None else delivery_days
+            expected_completion = (as_of_date + timedelta(days=delivery_days + rd)).isoformat()
             if dl_date:
                 fits_deadline = expected_completion <= deadline
 

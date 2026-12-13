@@ -1,6 +1,6 @@
 """Centralized Google Gemini client with fallback, retries, and usage tracking."""
 
-import os, time, json, hashlib
+import os, time, json, hashlib, threading
 from config import (
     GEMINI_API_KEY, GEMINI_MODEL, GEMINI_TIMEOUT_SECONDS, GEMINI_MAX_RETRIES,
     GEMINI_BUDGET_USD, DEFAULT_MODEL_CANDIDATES,
@@ -21,12 +21,24 @@ class TokenTracker:
         self.input_tokens = 0
         self.output_tokens = 0
         self.errors = 0
+        self.failed_calls = 0
+        self.cache_hits = 0
         self.model_used = None
+        self.last_error = None
 
     def record(self, in_tok, out_tok):
         self.calls += 1
         self.input_tokens += in_tok or 0
         self.output_tokens += out_tok or 0
+
+    def record_failure(self, err=None):
+        self.failed_calls += 1
+        self.errors += 1
+        if err is not None:
+            self.last_error = str(err)
+
+    def record_cache_hit(self):
+        self.cache_hits += 1
 
     def to_dict(self):
         total = self.input_tokens + self.output_tokens
@@ -34,10 +46,13 @@ class TokenTracker:
         return {
             "model": self.model_used,
             "calls": self.calls,
+            "failed_calls": self.failed_calls,
+            "cache_hits": self.cache_hits,
             "input_tokens": self.input_tokens,
             "output_tokens": self.output_tokens,
             "total_tokens": total,
             "estimated_cost_usd": round(cost, 6),
+            "last_error": self.last_error,
         }
 
 
@@ -50,34 +65,67 @@ class GeminiClient:
         self.client = None
         self.model = None
         self._cache = {}
+        self._lock = threading.Lock()
+        self._last_call = 0.0
         if self.enabled:
             try:
-                self.client = genai.Client(api_key=GEMINI_API_KEY)
+                self.client = genai.Client(api_key=GEMINI_API_KEY, http_options={"timeout": GEMINI_TIMEOUT_SECONDS * 1000})
                 self._select_model()
             except Exception as e:
                 self.enabled = False
                 self._error = str(e)
 
-    def _select_model(self):
-        if GEMINI_MODEL:
-            self.model = GEMINI_MODEL
-            tracker.model_used = self.model
-            return
-        # verify a supported model with a tiny request
-        for cand in DEFAULT_MODEL_CANDIDATES:
+    _MIN_INTERVAL = 8.0
+
+    def _throttle(self):
+        with self._lock:
+            now = time.monotonic()
+            wait = (self._last_call + self._MIN_INTERVAL) - now
+            if wait > 0:
+                time.sleep(wait)
+            self._last_call = time.monotonic()
+
+    def _retry_sleep(self, err):
+        s = str(err)
+        # parse "retry in Xs" or "retryDelay": "Xs"
+        import re
+        m = re.search(r"retry in ([0-9]+(?:\.[0-9]+)?)s", s, re.I)
+        if not m:
+            m = re.search(r"retryDelay[^0-9]*([0-9]+(?:\.[0-9]+)?)s", s, re.I)
+        if m:
             try:
-                resp = self.client.models.generate_content(model=cand, contents="ping")
+                time.sleep(float(m.group(1)) + 1.0)
+                return
+            except Exception:
+                pass
+        if "429" in s or "RESOURCE_EXHAUSTED" in s:
+            time.sleep(20.0)
+        else:
+            pass
+
+    def _select_model(self):
+        candidates = []
+        if GEMINI_MODEL:
+            candidates.append(GEMINI_MODEL)
+        candidates += [c for c in DEFAULT_MODEL_CANDIDATES if c not in candidates]
+        for cand in candidates:
+            try:
+                self._throttle()
+                resp = self.client.models.generate_content(model=cand, contents="Reply with the JSON {\"ok\": true}")
                 if resp is not None:
                     self.model = cand
                     tracker.model_used = cand
-                    # record usage if available
                     self._record_usage(resp)
                     return
-            except Exception:
+            except Exception as e:
+                tracker.record_failure(e)
+                self._retry_sleep(e)
                 continue
-        # fallback to first candidate without verification
-        self.model = DEFAULT_MODEL_CANDIDATES[0]
-        tracker.model_used = self.model
+        # no verified model -> disable
+        self.enabled = False
+        self._error = "No verified Gemini model available."
+        self.model = None
+        tracker.model_used = None
 
     def _record_usage(self, resp):
         try:
@@ -99,6 +147,7 @@ class GeminiClient:
             return fallback, False
         key = self._cache_key(prompt, media_hash)
         if key in self._cache:
+            tracker.record_cache_hit()
             return self._cache[key], True
         # simple budget guard
         try:
@@ -111,6 +160,7 @@ class GeminiClient:
         last_err = None
         for attempt in range(GEMINI_MAX_RETRIES):
             try:
+                self._throttle()
                 contents = prompt
                 if media:
                     # media is a list of (mime, bytes) or file paths; pass as parts
@@ -132,14 +182,15 @@ class GeminiClient:
                 return obj, True
             except Exception as e:
                 last_err = e
-                time.sleep(2 ** attempt)
-        tracker.errors += 1
+                tracker.record_failure(e)
+                self._retry_sleep(e)
         return fallback, False
 
     def verify_connectivity(self):
         if not self.enabled:
             return False, "Gemini disabled (no API key or SDK)."
         try:
+            self._throttle()
             resp = self.client.models.generate_content(model=self.model, contents="Reply with the JSON {\"ok\": true}")
             self._record_usage(resp)
             return True, "ok"
