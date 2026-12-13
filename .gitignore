@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated submissions (per challenge rules)
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+log.txt
+
+# Caches
+.cache/
+*.cache
+submission-stage/

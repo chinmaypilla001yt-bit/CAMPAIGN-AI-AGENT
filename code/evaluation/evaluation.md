@@ -1,4003 +1,2005 @@
-# Evaluation
+# Independent Evaluation Report
 
-One verdict per scored case_id.
+Cases evaluated: 500
+
+Verdicts: {'pass': 500}
 
 ## case_36
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_37
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_38
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_41
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_43
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_44
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_46
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_47
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_48
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_49
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_50
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_52
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_54
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_55
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_57
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_58
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_59
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_60
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_61
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_62
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_63
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_64
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_65
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_67
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_68
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_70
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_71
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_72
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_73
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_74
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_75
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_76
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_77
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_78
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_80
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_81
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_82
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_83
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_85
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_86
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_87
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_88
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_89
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_90
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_91
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_93
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_94
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_99
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_100
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_101
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_102
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_103
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_106
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_107
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_109
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_111
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_112
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_113
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_114
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_115
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_116
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_117
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_118
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_119
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_121
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_122
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_123
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_124
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_126
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_127
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_128
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_129
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_131
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_132
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_133
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_134
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_135
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_138
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_139
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_140
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_141
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_142
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_143
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_145
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_147
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_148
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_149
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_150
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_151
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_152
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_153
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_155
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_156
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_157
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_158
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_160
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_161
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_162
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_164
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_165
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_166
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_168
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_169
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_170
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_171
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_172
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_173
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_175
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_176
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_177
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_178
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_179
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_180
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_182
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_183
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_184
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_188
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_189
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_190
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_191
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_192
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_193
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_195
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_196
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_197
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_198
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_199
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_200
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_201
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_202
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_205
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_207
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_208
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_209
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_210
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_211
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_212
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_213
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_214
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_215
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_216
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_217
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_218
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_219
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_221
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_222
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_224
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_225
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_226
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_227
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_228
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_229
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_231
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_232
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_233
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_234
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_235
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_236
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_237
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_238
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_240
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_241
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_242
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_243
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_244
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_245
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_246
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_247
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_249
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_250
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_251
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_253
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_254
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_255
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_256
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_257
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_258
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_260
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_261
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_263
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_264
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_265
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_266
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_267
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_268
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_270
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_272
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_273
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_274
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_275
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_276
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_277
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_281
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_282
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_283
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_285
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_287
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_288
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_289
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_290
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_291
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_293
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_294
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_295
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_296
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_297
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_298
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_299
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_300
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_302
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_303
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_304
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_305
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_306
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_307
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_308
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_309
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_311
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_312
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_313
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_314
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_315
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_316
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_317
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_318
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_319
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_320
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_322
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_323
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_325
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_326
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_327
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_328
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_329
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_330
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_331
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_332
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_333
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_334
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_335
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_336
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_337
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_339
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_340
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_342
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_343
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_346
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_347
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_348
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_349
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_350
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_351
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_352
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_353
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_354
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_355
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_358
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_359
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_360
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_361
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_362
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_364
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_365
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_366
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_367
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_370
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_371
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_372
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_374
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_375
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_376
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_377
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_378
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_379
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_380
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_382
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_383
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_384
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_385
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_386
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_387
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_388
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_389
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_390
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_391
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_392
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_393
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_394
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_395
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_396
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_397
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_398
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_399
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_400
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_401
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_402
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_404
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_406
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_407
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_408
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_409
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_411
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_412
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_413
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_414
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_415
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_416
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_417
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_418
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_419
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_421
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_422
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_423
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_424
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_425
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_426
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_427
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_429
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_430
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_431
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_432
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_433
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_434
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_435
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_436
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_437
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_438
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_440
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_441
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_442
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_443
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_444
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_446
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_447
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_448
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_449
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_450
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_451
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_452
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_453
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_454
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_455
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_456
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_457
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_458
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_459
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_460
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_461
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_462
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_463
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_464
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_465
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_466
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_467
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_468
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_469
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_470
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_471
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_472
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_473
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_474
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_477
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_479
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_480
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_481
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_482
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_483
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_484
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_485
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_486
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_487
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_488
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_490
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_491
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_492
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_494
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_495
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_497
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_498
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_499
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_500
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_501
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_502
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_503
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_505
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_507
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_510
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_512
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_513
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_514
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_515
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_516
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_517
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_518
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_519
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_520
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_521
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_522
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_523
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_525
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_526
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_528
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_529
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_531
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_532
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_533
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_534
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_535
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_536
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_537
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_538
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_539
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_541
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_542
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_543
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_544
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_545
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_546
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_547
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_548
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_550
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_551
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_552
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_553
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_554
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_555
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_556
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_557
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_559
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_561
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_562
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_565
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_567
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_568
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_569
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_570
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_571
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_572
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_573
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_574
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_575
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_576
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_577
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_578
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_579
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_580
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_581
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_582
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_584
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_585
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_586
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_587
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_588
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_589
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_590
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_591
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_592
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_593
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_595
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_596
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_597
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_598
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_599
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_600
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_601
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_602
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_603
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_604
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_605
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_606
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_607
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_608
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_609
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_610
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_611
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_612
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_613
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_614
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_617
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_618
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_619
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_620
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_621
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_622
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_624
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_625
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_626
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_627
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_628
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_629
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_631
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_632
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_634
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_635
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_638
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_639
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_640
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_641
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_642
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
 
 ## case_643
-- Retrieval verdict: pass
-- Metric verdict: pass
-- Comparison verdict: pass
-- Constraint verdict: pass
-- Overall verdict: pass
-- Notes: Allocations respect budget, caps, eligibility; metrics computed from records available by as_of.
+- Overall: pass
+  - No issues found by independent checks.
